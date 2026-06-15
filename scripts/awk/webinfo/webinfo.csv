@@ -1,0 +1,16 @@
+Website,Status,Title,ContentType,IP,City,Country,PhoneCode
+https://xfce.org,OK,Xfce Desktop Environment,text/html,217.70.191.87,Paris,France,+33
+https://docs.xfce.org,OK,start [Xfce Docs],text/html,217.70.191.87,Paris,France,+33
+https://0t1.me,ERR,Site not found · GitHub Pages,text/html,172.67.73.31,Toronto,Canada,+1
+https://hachyderm.io,OK,Hachyderm.io,text/html,45.79.111.81,Fremont,United States,+1
+https://slashdot.org,OK,Slashdot: News for nerds  stuff that matters  & software,text/html,104.18.4.215,Toronto,Canada,+1
+https://gitlab.com,OK,Finally  AI for the entire software lifecycle.,text/html,172.65.251.78,Toronto,Canada,+1
+https://gitlab.xfce.org,OK,Explore groups · GitLab,text/html,46.226.110.88,Luxembourg,Luxembourg,+352
+https://mywiki.wooledge.org,OK,EnglishFrontPage - Greg's Wiki,text/html,199.231.184.176,Secaucus,United States,+1
+https://python.org,OK,couldn't fetch it,text/html,151.101.128.223,Montreal,Canada,+1
+https://soylentnews.org,OK,SoylentNews: SoylentNews is people,text/html,192.163.30.227,Las Vegas,United States,+1
+https://lemmy.world,OK,Lemmy.World - A generic Lemmy server for everyone to use.,text/html,104.26.9.209,Toronto,Canada,+1
+https://bsky.app,OK,Bluesky,text/html,18.189.132.252,Dublin,United States,+1
+https://askubuntu.com,OK,Ask Ubuntu,text/html,198.252.206.1,New York,United States,+1
+https://mail.protonmail.com,OK,Proton Mail,text/html,185.70.42.42,Plan-les-Ouates,Switzerland,+41
+https://discuss.python.org,OK,Discussions on Python.org,text/html,python1.hosted-by-discourse.com.,Seattle,United States,+1
