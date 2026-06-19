@@ -1,9 +1,8 @@
-#!/bin/sh env python
-# /home/kbowen/.pyenv/shims/python
+#!/usr/bin/env python
+
 # https://realpython.com/python-sleep/
 
 import time
-
 from urllib import error, request
 
 
@@ -46,6 +45,5 @@ def uptime_bot(url):
 
 
 if __name__ == "__main__":
-    # url = 'http://www.google.com/'
-    url = "http://www.google.com/py"
+    url = "http://www.google.com/"
     uptime_bot(url)
