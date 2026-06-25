@@ -87,8 +87,10 @@ def audit(session):
         "pip-audit",
         "--desc",
         "--aliases",
-        "--ignore-vuln",
-        "GHSA-4xh5-x5gv-qwph",
+        # nox-audit ignore vulnerability format
+        # <package_name> <version_number> - <CVE Identifier (CVE-2026-XXXXX)
+        # "--ignore-vuln",
+        # "GHSA-XXXX-XXXX-XXXX",
     )
 
 
