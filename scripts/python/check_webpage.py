@@ -3,11 +3,12 @@
 # https://realpython.com/python-sleep/
 
 import time
-from urllib import error, request
+import urllib.error
+import urllib.request
 
 
 def sleep(timeout, retry=3):
-    def the_real_decorator(function):
+    def sleep_doctor(function):
         def wrapper(*args, **kwargs):
             retries = 0
             while retries < retry:
@@ -22,28 +23,27 @@ def sleep(timeout, retry=3):
 
         return wrapper
 
-    return the_real_decorator
+    return sleep_doctor
 
 
-@sleep(3)
+@sleep(4)
 def uptime_bot(url):
     try:
-        conn = request.urlopen(url)
-    except error.HTTPError as e:
+        urllib.request.urlopen(url)  # ruff:ignore[suspicious-url-open-usage]
+
+    except urllib.error.HTTPError as e:
         # Email admin / log
         print(f"HTTPError: {e.code} for {url}")
-        # Re-raise exception for the decorator
-        raise error.HTTPError
-    except error.URLError as e:
+
+    except urllib.error.URLError as e:
         # Email admin / log
-        print(f"URLError: {e.code} for {url}")
-        # Re-raise exception for the decorator
-        raise error.URLError
+        print(f"URLError: {e.reason} for {url}")
+
     else:
         # Website is up
         print(f"{url} is up")
 
 
 if __name__ == "__main__":
-    url = "http://www.google.com/"
+    url = "http://www.xfce.org/"
     uptime_bot(url)

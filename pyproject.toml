@@ -38,7 +38,7 @@ package-mode = false
 
 [tool.poetry.group.dev.dependencies]
 coverage = { version = ">=7.0.0, <8.0.0", extras = ["toml"] }
-nox = "2026.4.10"
+nox = "2026.7.11"
 pip-audit = ">=2.9.0, <3.0.0"
 pre-commit = ">=4.0, <5.0"
 pytest = "9.1.1"
@@ -49,7 +49,7 @@ sphinx-lint = "1.0.2"
 towncrier = "25.8.0"
 
 [tool.poetry.requires-plugins]
-poetry-plugin-export = ">=1.8"
+poetry-plugin-export = ">=1.10.0"
 
 [tool.ruff]
 preview = true
@@ -66,18 +66,14 @@ target-version = "py314"
 # Exclude a variety of commonly ignored directories.
 exclude = [
     ".git",
+    "changelog",
+    "__pycache__",
     # ".mypy_cache",
     # ".nox",
     # ".pytest_cache",
     # ".ruff_cache",
-    # "__pycache__",
-    # "__pypackages__",
-    "htmlcov",
-    "migrations",
-    "images",
-    "media",
 ]
-extend-exclude = ["scripts/python/check_webpage.py"]
+# extend-exclude = ["scripts/python/check_webpage.py"]
 
 [tool.ruff.lint]
 select = [
@@ -193,7 +189,7 @@ name = "Improved documentation"
 showcontent = true
 
 [[tool.towncrier.type]]
-# New behaviors, public APIs. That sort of stuff.
+# New behaviors, public APIs, etc.
 directory = "feature"
 name = "New features"
 showcontent = true
