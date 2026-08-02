@@ -1,16 +1,18 @@
-#! /bin/bash
+#!/usr/bin/env bash
 
-#{{{ ======================================================================= #
+# ========================================================================== #
 # Author: Kevin Bowen <kevin.bowen@gmail.com>
 # Script Name: docker_clean.sh
 # Description:
 #   Clean up intermediate docker images
 #
 # Created: 20221016
-# Last modified: 20221027
+# Last modified: 20260801
 # Dependencies:
-#	None
-#}}} ======================================================================= #
+#    bash >= 4.0.0
+#    docker
+#
+# ========================================================================== #
 
 docker image ls | grep none | awk  '{ print $3 }' > results.txt
 
