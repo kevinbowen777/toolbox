@@ -1,10 +1,10 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
-#{{{ ======================================================================= #
+# ========================================================================== #
 # Author: Kevin Bowen <kevin.bowen@gmail.com>
 # Script Name: create_dirs_files_text.sh
 # Description:
-#		  Create dirs & subdirs with multiple files and add text to files
+#    Create dirs & subdirs with multiple files and add text to files
 #
 #    This script will create the following directory tree
 #
@@ -37,11 +37,12 @@
 #                        └── file3.txt
 #
 # Source : http://www.github.com/kevinbowen777/toolbox.git
-# Last modified: 20230315
+# Last modified: 20260801
+# Created: 20230315
 # Dependencies:
-#	bash >= 4.0.0
-#     
-#}}} ======================================================================= #
+#    bash >= 4.0.0
+#
+# ========================================================================== #
 
 shopt -s globstar
 
