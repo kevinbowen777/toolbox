@@ -7,11 +7,10 @@ import nox
 PYTHON_VERSIONS = ["3.15"]
 nox.options.sessions = "audit", "lint", "coverage", "tests"
 locations = (
-    "accounts",
-    "config",
-    "pages",
+    "notes",
+    "scripts",
+    "templates",
     "./noxfile.py",
-    "docs/conf.py",
 )
 
 
@@ -53,13 +52,6 @@ def coverage(session):
     session.run("coverage", "report", "-m", "--skip-covered")
     session.run("coverage", "json", "-o", "htmlcov/coverage.json")
     session.run("coverage", "html")
-
-
-@nox.session(python=PYTHON_VERSIONS)
-def docs(session):
-    """Build the documentation."""
-    install_with_constraints(session, "sphinx")
-    session.run("sphinx-build", "docs", "docs/_build")
 
 
 @nox.session(python=PYTHON_VERSIONS)

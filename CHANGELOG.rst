@@ -27,6 +27,18 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+toolbox 0.1.1 (2026-11-29)
+==========================
+
+Contributor-facing changes
+--------------------------
+
+- : Add PostgreSQL backup scripts
+
+- : Add support for Python 3.15.x
+
+- : Migrate default branch to main
+
 toolbox 0.1.0 (2022-06-19)
 ==========================
 
